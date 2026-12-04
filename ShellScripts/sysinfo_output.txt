@@ -1,0 +1,21 @@
+======================================
+Name: Nikhil Nehra
+Roll Number: REPLACE_WITH_YOUR_ROLL_NUMBER
+Date: Fri Dec  4 18:37:09 UTC 2026
+======================================
+
+CPU INFORMATION
+CPU(s):                                  8
+Model name:                              11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz
+
+MEMORY INFORMATION
+Total Memory: 7.6Gi
+Used Memory: 508Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     86 systemd-udevd    0.0
+    211 unattended-upgr  0.0
+
+Report generated successfully.
