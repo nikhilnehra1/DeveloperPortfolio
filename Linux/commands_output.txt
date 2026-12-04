@@ -1,0 +1,62 @@
+===== ls -la ~ =====
+total 80
+drwxr-x--- 8 nikhil nikhil  4096 Dec  4 18:29 .
+drwxr-xr-x 3 root   root    4096 Oct  6 07:10 ..
+-rw------- 1 nikhil nikhil 15024 Nov 29 18:16 .bash_history
+-rw-r--r-- 1 nikhil nikhil   220 Oct  6 07:10 .bash_logout
+-rw-r--r-- 1 nikhil nikhil  3771 Oct  6 07:10 .bashrc
+drwxr-x--- 4 nikhil nikhil  4096 Oct  6 07:11 .cache
+drwxr-x--- 3 nikhil nikhil  4096 Oct  6 07:11 .config
+-rw-r--r-- 1 nikhil nikhil    90 Dec  4 18:26 .gitconfig
+-rw------- 1 nikhil nikhil    20 Nov 20 08:52 .lesshst
+drwx------ 3 nikhil nikhil  4096 Oct  6 09:07 .local
+-rw-rw-r-- 1 nikhil nikhil     0 Dec  4 18:23 .motd_shown
+-rw-r--r-- 1 nikhil nikhil   807 Oct  6 07:10 .profile
+-rw------- 1 nikhil nikhil  1538 Oct  6 09:24 .viminfo
+drwxr-xr-x 8 nikhil nikhil  4096 Dec  4 18:32 DeveloperPortfolio
+drwxr-xr-x 3 nikhil nikhil  4096 Nov 17 05:50 cse103_lab
+drwxr-xr-x 3 nikhil nikhil  4096 Nov 29 18:06 developer-portfolio
+-rw-r--r-- 1 nikhil nikhil     0 Oct  6 09:19 file
+-rwxr-xr-x 1 nikhil nikhil     0 Oct  6 09:59 hello.sh
+-rw-r--r-- 1 nikhil nikhil    18 Oct  6 09:14 html_pr
+-rw-r--r-- 1 nikhil nikhil     0 Oct  6 08:29 index.html
+-rw-r--r-- 1 nikhil nikhil     0 Oct  6 09:19 new
+-rw-r--r-- 1 nikhil nikhil     0 Oct  6 09:22 newfile
+-rw-r--r-- 1 nikhil nikhil     0 Oct  9 07:45 session-2.txt
+-rw-r--r-- 1 nikhil nikhil   249 Oct  6 10:12 system_info
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24152 15460 ?        Ss   18:23   0:00 /sbin/init
+root           2  0.0  0.0   3180  2208 hvc0     Sl+  18:23   0:00 /init
+root           7  0.0  0.0   3180  2048 hvc0     Sl+  18:23   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50404 16904 ?        S<s  18:23   0:00 /usr/lib/systemd/systemd-journald
+systemd+      79  0.0  0.1  22416 14572 ?        Ss   18:23   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  35328 12380 ?        Ss   18:23   0:00 /usr/lib/systemd/systemd-udevd
+root         105  0.0  0.0   2888  2016 ?        Ss   18:23   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         106  0.0  0.0   4472  3192 ?        Ss   18:23   0:00 /usr/sbin/cron -f -P
+message+     107  0.0  0.0   8816  5600 ?        Ss   18:23   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         231G   74G  157G  33% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            3.9G   36K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.8G  2.8M  3.8G   1% /init
+none            3.9G  508K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             231G   74G  157G  33% /mnt/c
+D:\             245G  102M  245G   1% /mnt/d
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           779M   12K  779M   1% /run/user/1000
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       508Mi       7.1Gi       3.5Mi       194Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
