@@ -1,6 +1,6 @@
 # My Learning Roadmap
 **Name:** Nikhil Nehra
-**Course:** BTech CSE (AI & ML)
+**Course:** BTech CSE (AI BTech CSE (AI & ML) ML) - K.R. Mangalam University, Section A, Batch 2026-2030
 
 ## Semester 1 – Current
 
