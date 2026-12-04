@@ -15,7 +15,7 @@ This portfolio demonstrates the technical skills acquired during Semester 1.
 
 ## Profiles
 - GitHub: https://github.com/nikhilnehra1
-- LinkedIn: ADD_YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/nikhil-nehra-887b11365/
 
 ## Screenshots
 Supporting evidence is available in the Screenshots folder.
